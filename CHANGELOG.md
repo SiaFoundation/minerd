@@ -1,3 +1,13 @@
+## 0.5.8 (2026-12-16)
+
+### Features
+
+- Update go.sia.tech/web/walletd from v0.36.2 to v0.37.1.
+
+### Fixes
+
+- Update walletd from v2.16.1 to v2.16.2.
+
 ## 0.5.7 (2026-11-30)
 
 ### Fixes
