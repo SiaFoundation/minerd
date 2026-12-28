@@ -4,9 +4,9 @@ go 1.26.0
 
 require (
 	go.sia.tech/core v0.22.2
-	go.sia.tech/coreutils v0.25.7
+	go.sia.tech/coreutils v0.25.9
 	go.sia.tech/jape v0.14.5
-	go.sia.tech/walletd/v2 v2.16.2
+	go.sia.tech/walletd/v2 v2.16.4
 	go.sia.tech/web/walletd v0.37.1
 	go.uber.org/zap v1.28.0
 	golang.org/x/term v0.49.0
@@ -25,7 +25,7 @@ require (
 	github.com/julienschmidt/httprouter v1.3.0 // indirect
 	github.com/klauspost/compress v1.20.5 // indirect
 	github.com/klauspost/cpuid/v2 v2.2.9 // indirect
-	github.com/mattn/go-sqlite3 v1.14.54 // indirect
+	github.com/mattn/go-sqlite3 v1.14.55 // indirect
 	github.com/quic-go/qpack v0.6.0 // indirect
 	github.com/quic-go/quic-go v0.66.1-0.20261206062329-6b89a2d7a583 // indirect
 	github.com/quic-go/webtransport-go v0.14.0 // indirect
@@ -35,7 +35,7 @@ require (
 	go.sia.tech/web v0.0.0-20240610131903-5611d44a533e // indirect
 	go.uber.org/multierr v1.11.0 // indirect
 	golang.org/x/arch v0.0.0-20210923205945-b76863e36670 // indirect
-	golang.org/x/crypto v0.61.0 // indirect
+	golang.org/x/crypto v0.62.0 // indirect
 	golang.org/x/exp v0.0.0-20240506185415-9bf2ced13842 // indirect
 	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
